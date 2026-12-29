@@ -1,29 +1,33 @@
-Olá! Eu sou Gabriel Santos 👋
+# Olá! Eu sou Gabriel Santos 👋
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas – Uniube.
 
-💻 Interessado em desenvolvimento Frontend e tecnologia.
+💻 Interessado em tecnologia e desenvolvimento Frontend.
 
-Tecnologias e conhecimentos
+📍 Uberaba, Minas Gerais – Brasil.
 
-HTML5
+## 🚀 Sobre mim
 
-CSS3
+Estudante do último semestre de Análise e Desenvolvimento de Sistemas, com experiência em desenvolvimento Frontend, rotinas administrativas e sistemas de gestão empresarial.
 
-JavaScript
+Busco novos desafios e oportunidades de crescimento profissional.
 
-TypeScript
+## 🛠️ Tecnologias e ferramentas
 
-React.js
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-Git
+## 🌱 Interesses profissionais
 
-Sobre mim
+- Tecnologia e inovação
+- Desenvolvimento de sistemas
+- Gestão e processos empresariais
+- Tecnologia aplicada ao agronegócio
 
-Estou em constante aprendizado e desenvolvimento na área de tecnologia, buscando aprimorar meus conhecimentos por meio de estudos, cursos e projetos práticos.
+## 📫 Conecte-se comigo
 
-Tenho interesse em desenvolvimento de sistemas, inovação e soluções tecnológicas, além de estar aberto a novos desafios e oportunidades profissionais.
-
-Objetivo
-
-Continuar desenvolvendo minhas habilidades técnicas e profissionais, contribuindo com projetos e equipes que valorizem tecnologia, colaboração e aprendizado contínuo.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-santos-a21a3230a/)
